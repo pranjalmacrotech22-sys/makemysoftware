@@ -1,0 +1,205 @@
+.page-wrapper {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.page-hero {
+  position: relative;
+  padding: 10rem 0 5rem;
+  overflow: hidden;
+  text-align: center;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.page-hero-glow {
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 700px; height: 400px;
+  background: radial-gradient(ellipse, rgba(79,70,229,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.page-hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.page-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.25rem;
+}
+
+.page-subtitle {
+  color: #475569;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin-bottom: 2rem;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #4f46e5 0%, #0891b2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.page-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.9rem 2rem;
+  background: linear-gradient(135deg, #4f46e5, #3730a3);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  box-shadow: 0 4px 20px rgba(79,70,229,0.25);
+  transition: all 0.3s ease;
+}
+
+.page-hero-cta:hover {
+  box-shadow: 0 8px 30px rgba(79,70,229,0.35);
+  transform: translateY(-2px);
+}
+
+/* Features Grid */
+.features-section {
+  padding: 5rem 0 6rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.feature-detail-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 20px;
+  padding: 2rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.feature-detail-card:hover {
+  border-color: var(--card-color, rgba(79, 70, 229, 0.3));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.fdc-glow {
+  position: absolute;
+  top: -30px; right: -30px;
+  width: 150px; height: 150px;
+  background: radial-gradient(circle, var(--card-color, #4f46e5) 0%, transparent 70%);
+  opacity: 0;
+  filter: blur(30px);
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.feature-detail-card:hover .fdc-glow {
+  opacity: 0.1;
+}
+
+.fdc-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  background: rgba(79, 70, 229, 0.05);
+  border: 1px solid rgba(79, 70, 229, 0.1);
+  border-radius: 14px;
+  color: var(--card-color, #4f46e5);
+  transition: all 0.3s ease;
+}
+
+.feature-detail-card:hover .fdc-icon {
+  background: var(--card-color, #4f46e5);
+  color: #fff;
+  transform: scale(1.05);
+  border-color: transparent;
+}
+
+.fdc-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.25rem;
+}
+
+.fdc-subtitle {
+  color: #64748b;
+  font-size: 0.82rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.fdc-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.fdc-points li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #475569;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.fdc-check {
+  color: #10b981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fdc-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.7rem 1.4rem;
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.15);
+  border-radius: 8px;
+  color: #4f46e5;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.fdc-btn:hover {
+  background: #4f46e5;
+  color: white;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 968px) {
+  .features-grid { grid-template-columns: repeat(2,1fr); }
+  .page-title { font-size: 2.5rem; }
+}
+
+@media (max-width: 600px) {
+  .features-grid { grid-template-columns: 1fr; }
+  .page-title { font-size: 2rem; }
+}

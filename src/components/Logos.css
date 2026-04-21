@@ -1,0 +1,95 @@
+.logos-section {
+  background: #ffffff;
+  padding: 4rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.logos-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.logos-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #64748b;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.logos-track-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.logos-fade-left,
+.logos-fade-right {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.logos-fade-left {
+  left: 0;
+  background: linear-gradient(90deg, #ffffff 0%, transparent 100%);
+}
+
+.logos-fade-right {
+  right: 0;
+  background: linear-gradient(-90deg, #ffffff 0%, transparent 100%);
+}
+
+.logos-track {
+  display: flex;
+  gap: 1rem;
+  animation: logoScroll 25s linear infinite;
+  width: max-content;
+}
+
+.logos-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes logoScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.logo-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: #f8fafc;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 100px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.logo-chip:hover {
+  background: rgba(79, 70, 229, 0.05);
+  border-color: rgba(79, 70, 229, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.logo-chip-icon {
+  font-size: 1rem;
+}
+
+.logo-chip-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+  transition: color 0.2s ease;
+}
+
+.logo-chip:hover .logo-chip-name {
+  color: #4f46e5;
+}
